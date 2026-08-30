@@ -14,11 +14,11 @@ The repository combines QGIS project work, spatial database schema scripts, cada
 
 ## Live Map
 
-Open the static web map from:
+GitHub Pages URL:
 
-`webmap/index.html`
+`https://adhinortey-dev.github.io/cadastral-web-gis-qgis2web/`
 
-If published with GitHub Pages, the root `index.html` redirects directly to the web map.
+The root page redirects to the static qgis2web map in `webmap/index.html`.
 
 ## Repository Structure
 
