@@ -1,0 +1,6 @@
+*.qgs~
+*.aux.xml
+*.mldata
+*.zip
+Thumbs.db
+.DS_Store
