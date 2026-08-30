@@ -14,11 +14,19 @@ The repository combines QGIS project work, spatial database schema scripts, cada
 
 ## Live Map
 
-GitHub Pages URL:
+GitHub Pages URL after enabling Pages from the repository settings:
 
 `https://adhinortey-dev.github.io/cadastral-web-gis-qgis2web/`
 
 The root page redirects to the static qgis2web map in `webmap/index.html`.
+
+To activate the live map in GitHub:
+
+1. Open the repository on GitHub.
+2. Go to `Settings` > `Pages`.
+3. Under `Build and deployment`, set `Source` to `Deploy from a branch`.
+4. Select branch `main` and folder `/ (root)`.
+5. Click `Save`.
 
 ## Repository Structure
 
