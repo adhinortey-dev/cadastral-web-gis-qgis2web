@@ -1,4 +1,4 @@
-# Cadastral Web GIS with QGIS and qgis2web
+﻿# Cadastral Web GIS with QGIS and qgis2web
 
 This project demonstrates a cadastral Web GIS workflow for parcel title visualization, land claim mapping, and boundary dispute analysis. It was developed as an academic land administration exercise at the University of Twente.
 
@@ -32,16 +32,16 @@ To activate the live map in GitHub:
 
 ```text
 .
-├── data/
-│   └── gis/                  # QGIS projects, GeoPackages, and shapefile layers
-├── database/
-│   └── sql/                  # SQL schema, constraints, indexes, and code lists
-├── docs/                     # Assignment report
-├── layouts/                  # QGIS print layout templates
-├── results/                  # Final cartographic output
-├── webmap/                   # qgis2web Leaflet export
-├── index.html                # Redirect to the web map
-└── README.md
+|-- data/
+|   `-- gis/                  # QGIS projects, GeoPackages, and shapefile layers
+|-- database/
+|   `-- sql/                  # SQL schema, constraints, indexes, and code lists
+|-- docs/                     # Assignment report
+|-- layouts/                  # QGIS print layout templates
+|-- results/                  # Final cartographic output
+|-- webmap/                   # qgis2web Leaflet export
+|-- index.html                # Redirect to the web map
+`-- README.md
 ```
 
 ## Data
